@@ -114,3 +114,41 @@ body {
     color: var(--grey-100);
     background-color: var(--dark-blue);
 }
+
+
+@media (min-width: 48em) {
+    .testimonials { 
+        max-width: 46rem;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "daniel jonathan"
+        "jeanette kira"
+        "patrick patrick";
+    }
+    .daniel {
+        background: var(--purple-500) url(./images/bg-pattern-quotation.svg) no-repeat right 2rem top;
+        grid-area: daniel;
+    }
+    .jonathan {
+        grid-area: jonathan;
+    }
+    .jeanette {
+        grid-area: jeanette;
+    }
+    .kira {
+        grid-area: kira;
+    }
+    .patrick {
+        grid-area: patrick;
+    }
+}
+
+@media (min-width: 70em) {
+    .testimonials { 
+        max-width: 68rem;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas: 
+        "daniel daniel jonathan kira"
+        "jeanette patrick patrick kira";
+    }
+}
