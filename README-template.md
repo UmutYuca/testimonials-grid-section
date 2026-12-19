@@ -1,6 +1,6 @@
-# Frontend Mentor - Testimonials grid section solution
+# Frontend Mentor - Testimonials Grid Section solution
 
-This is a solution to the [Testimonials grid section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is my solution to the [Testimonials Grid Section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7). Frontend Mentor challenges help improve front-end development skills by building realistic projects.
 
 ## Table of contents
 
@@ -11,111 +11,83 @@ This is a solution to the [Testimonials grid section challenge on Frontend Mento
 - [My process](#my-process)
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
+  - [What tripped me up](#what-tripped-me-up)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
+  - [AI collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
+
+A responsive testimonials section featuring five cards with different background colors and profile images. The layout adapts to mobile, tablet and desktop screen sizes using CSS Grid.
 
 ### The challenge
 
 Users should be able to:
 
-- View the optimal layout for the site depending on their device's screen size
+- View the optimal layout depending on their device's screen size.
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![Testimonials Grid Section](./screenshot.jpg)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Repository URL: [GitHub Repository](https://github.com/UmutYuca/testimonials-grid-section)
+- Live Site URL: [Live Demo](https://testimonials-grid-section-mu-ten.vercel.app/)
 
 ## My process
+
+I started by building the semantic HTML structure for the testimonials and then moved on to styling the cards with CSS. I followed a mobile-first approach and used CSS Grid and media queries to create different layouts for mobile, tablet and desktop screens.
 
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom properties
-- Flexbox
-- CSS Grid
+- CSS custom properties for the color palette
+- Flexbox for profile and author alignment
+- CSS Grid for responsive card layouts
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+- CSS media queries
+- Relative units (`rem` and `em`) for sizing and spacing
+- `clip-path` for visually hiding the screen-reader-only heading
+- Barlow Semi Condensed font
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+**Creating responsive layouts with CSS Grid**
 
-To see how you can add code snippets, see below:
+I learned how to use `grid-template-areas` to arrange testimonial cards differently across tablet and desktop layouts. This helped me understand how to reorganize elements without changing the HTML structure.
 
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
+**Choosing responsive breakpoints**
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+I practiced using separate breakpoints for tablet and desktop layouts. I tested different viewport widths and adjusted the breakpoints to make sure the cards had enough space and the layouts looked balanced.
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+**Improving accessibility with visually hidden content**
+
+I learned how to use a `.sr-only` utility class and `clip-path: inset(50%)` to visually hide a heading while keeping it available to screen readers.
+
+### What tripped me up
+
+**Choosing responsive breakpoints and card dimensions.**
+
+One of the challenges was finding the right breakpoint for the desktop layout. The initial breakpoint made the cards feel too narrow, so I tested different viewport widths and settled on a wider breakpoint.
+
+I also spent time adjusting the card spacing, typography and box shadows to get closer to the reference design.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+- Improve my understanding of CSS Grid and responsive layouts.
+- Become more confident with choosing breakpoints and sizing values.
+- Practice creating accessible and semantic HTML structures.
+- Improve my understanding of CSS effects such as box shadows and background images.
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+### AI collaboration
 
-### Useful resources
+I used ChatGPT as a learning and review partner during this project.
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
-
-### AI Collaboration
-
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+- I discussed HTML semantics, CSS concepts and responsive layout decisions.
+- I used feedback to understand problems and make adjustments rather than simply copying a complete solution.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+- Frontend Mentor - [@UmutYuca](https://www.frontendmentor.io/profile/UmutYuca)
+- GitHub - [@UmutYuca](https://github.com/UmutYuca)
